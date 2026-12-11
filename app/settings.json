@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "SoftwareDestiny22026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "gxy8-0e9a"
+}
